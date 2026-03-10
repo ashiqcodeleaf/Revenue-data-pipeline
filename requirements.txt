@@ -1,0 +1,22 @@
+# Core
+pandas>=2.1.0
+numpy>=1.26.0
+sqlalchemy>=1.4,<2.1
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+
+# Data Engineering
+apache-airflow>=2.8.0
+
+# Visualization
+streamlit>=1.31.0
+plotly>=5.18.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.29.0
+nbformat>=5.9.0
+
+# Utilities
+kagglehub>=0.3.0
+openpyxl>=3.1.0

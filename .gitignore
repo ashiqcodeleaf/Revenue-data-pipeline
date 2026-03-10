@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# Data
+data/raw/*.csv
+data/processed/*.csv
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
